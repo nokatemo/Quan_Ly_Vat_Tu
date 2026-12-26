@@ -32,5 +32,5 @@
 | Người | Module | Câu |
 |---|---|---|
 | Trần Trung Nguyên - N25DECE105 | Nhân viên + Menu | c, d, i |
-| Ngô Minh Tiến - N25DECE121 | Vật tư | a, b, h |
-| Bùi Vũ Nguyên Khoa - N25DECE097 | Hóa đơn + Tích hợp | e, f, g |
+| Ngô Minh Tiến - N25DECE121 | Vật tư | a, b, g |
+| Bùi Vũ Nguyên Khoa - N25DECE097 | Hóa đơn + Tích hợp | e, f, h |
